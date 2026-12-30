@@ -1,0 +1,13 @@
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.bak
+/reference/
+/Tools/*/
+*.log
+*.pfx
+*.key
+.env
+.env.*
