@@ -17,12 +17,3 @@ dotnet build EddxViewer.csproj -c Release
 ```
 
 실행 파일과 SHA-256 파일은 `bin\Release\net48`에 생성됩니다.
-
-## 테스트
-
-```powershell
-dotnet build tests/EddxViewer.Tests -c Release
-.\tests\EddxViewer.Tests\bin\Release\net48\EddxViewer.Tests.exe --filter=Display.HelpShortcut
-```
-
-전체 회귀 테스트 중 일부는 별도 관리하는 `reference` 폴더의 예제 도면과 테스트 자료가 필요합니다.
