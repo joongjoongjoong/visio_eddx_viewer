@@ -1647,7 +1647,7 @@ namespace EddxViewer
             }
 
             if (FindBar.Visibility == Visibility.Visible &&
-                (actualKey == Key.F3 || (actualKey == Key.Enter && FindQuery.IsKeyboardFocused)))
+                actualKey == Key.Enter && FindQuery.IsKeyboardFocused)
             {
                 e.Handled = true;
                 if (!e.IsRepeat) MoveFind((Keyboard.Modifiers & ModifierKeys.Shift) != 0 ? -1 : 1);
